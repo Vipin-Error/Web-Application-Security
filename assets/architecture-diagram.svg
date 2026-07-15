@@ -1,0 +1,28 @@
+<svg width="1200" height="700" viewBox="0 0 1200 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="700" fill="#0B1020"/>
+  <rect x="60" y="120" width="220" height="120" rx="18" fill="#12304A" stroke="#49C5B6" stroke-width="2"/>
+  <text x="170" y="170" fill="#E8F0F2" font-size="28" font-family="Arial" text-anchor="middle">Users</text>
+  <text x="170" y="205" fill="#9BC7C2" font-size="18" font-family="Arial" text-anchor="middle">Browsers / Mobile</text>
+  <rect x="350" y="120" width="220" height="120" rx="18" fill="#163B35" stroke="#49C5B6" stroke-width="2"/>
+  <text x="460" y="170" fill="#E8F0F2" font-size="28" font-family="Arial" text-anchor="middle">WAF</text>
+  <text x="460" y="205" fill="#9BC7C2" font-size="18" font-family="Arial" text-anchor="middle">Filtering & rules</text>
+  <rect x="640" y="120" width="240" height="120" rx="18" fill="#25324D" stroke="#49C5B6" stroke-width="2"/>
+  <text x="760" y="170" fill="#E8F0F2" font-size="28" font-family="Arial" text-anchor="middle">Web Application</text>
+  <text x="760" y="205" fill="#9BC7C2" font-size="18" font-family="Arial" text-anchor="middle">Frontend + Backend</text>
+  <rect x="940" y="120" width="200" height="120" rx="18" fill="#3D253E" stroke="#49C5B6" stroke-width="2"/>
+  <text x="1040" y="170" fill="#E8F0F2" font-size="28" font-family="Arial" text-anchor="middle">Database</text>
+  <text x="1040" y="205" fill="#9BC7C2" font-size="18" font-family="Arial" text-anchor="middle">Protected data</text>
+  <rect x="350" y="360" width="260" height="120" rx="18" fill="#402F18" stroke="#F3C969" stroke-width="2"/>
+  <text x="480" y="410" fill="#FFF5DA" font-size="28" font-family="Arial" text-anchor="middle">Monitoring</text>
+  <text x="480" y="445" fill="#F3DFA6" font-size="18" font-family="Arial" text-anchor="middle">Logs, SIEM, alerts</text>
+  <rect x="660" y="360" width="260" height="120" rx="18" fill="#3F1F34" stroke="#F08BC4" stroke-width="2"/>
+  <text x="790" y="410" fill="#FFF0F8" font-size="28" font-family="Arial" text-anchor="middle">DevSecOps</text>
+  <text x="790" y="445" fill="#F0BDD9" font-size="18" font-family="Arial" text-anchor="middle">SAST, DAST, CI/CD</text>
+  <path d="M280 180H350" stroke="#8FE2D7" stroke-width="4" stroke-linecap="round"/>
+  <path d="M570 180H640" stroke="#8FE2D7" stroke-width="4" stroke-linecap="round"/>
+  <path d="M880 180H940" stroke="#8FE2D7" stroke-width="4" stroke-linecap="round"/>
+  <path d="M760 240V320" stroke="#8FE2D7" stroke-width="4" stroke-linecap="round"/>
+  <path d="M760 320H790" stroke="#8FE2D7" stroke-width="4" stroke-linecap="round"/>
+  <path d="M640 420H610" stroke="#F3C969" stroke-width="4" stroke-linecap="round"/>
+  <text x="600" y="70" fill="#F8FBFC" font-size="36" font-family="Arial" text-anchor="middle">Web Application Security Architecture</text>
+</svg>
